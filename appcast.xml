@@ -1,8 +1,19 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>SevenShot</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 27 Nov 2026 17:42:25 -0300</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://7clicks-plus.github.io/sevenshot-updates/SevenShot-macos-arm64-2.zip" length="5714218" type="application/octet-stream" sparkle:edSignature="QOHeBLjrYo4IbLDMMU6UmeJOtSc6rl3Kj2HUKSMuYmEnr5AlDlRabTqErD3uAsJZHLcsnbvhzEs9gB8HriYJBA=="/>
+        </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Fri, 27 Nov 2026 17:38:56 -0300</pubDate>
@@ -10,10 +21,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://7clicks-plus.github.io/sevenshot-updates/SevenShot-macos-arm64-1.zip" length="5714210" type="application/octet-stream" sparkle:edSignature="TWuqon4UyFICmoJC9kuRuFh0eacmgjYlOcEo/0PoB1jBh7kI8yMMeR+AwPBKQxtkVQgwB5qmWdwKjhwcO1h8BA=="></enclosure>
+            <enclosure url="https://7clicks-plus.github.io/sevenshot-updates/SevenShot-macos-arm64-1.zip" length="5714210" type="application/octet-stream" sparkle:edSignature="TWuqon4UyFICmoJC9kuRuFh0eacmgjYlOcEo/0PoB1jBh7kI8yMMeR+AwPBKQxtkVQgwB5qmWdwKjhwcO1h8BA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: o5Keg3fDWVUKryLUe7dNz0su5YTnP1WRR2XkUaiarMfytRGAvLD6YHLpuZfz4drOC96wk8+BXK4oACKAEHt9Dw==
-length: 1117
+</rss>
+<!-- sparkle-signatures:
+edSignature: k/FVdpLp2IwCHu1JOApFbI6lrS3D37Q4l1KfC1fnYuW0E7qc7JjfmorlHxAwRbAapso54D6chSKDvU6vZvFgBA==
+length: 1785
 -->

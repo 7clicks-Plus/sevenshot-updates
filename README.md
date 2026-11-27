@@ -4,4 +4,4 @@ Canal oficial de distribuição do SevenShot para Apple Silicon. O Sparkle verif
 
 [Feed de atualizações](https://7clicks-plus.github.io/sevenshot-updates/appcast.xml)
 
-[Baixar SevenShot 0.1.0 notarizado](https://7clicks-plus.github.io/sevenshot-updates/SevenShot-macos-arm64-1.zip)
+[Baixar SevenShot 0.1.0 notarizado (build 2)](https://7clicks-plus.github.io/sevenshot-updates/SevenShot-macos-arm64-2.zip)
