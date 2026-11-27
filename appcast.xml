@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SevenShot</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 27 Nov 2026 17:38:56 -0300</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://7clicks-plus.github.io/sevenshot-updates/SevenShot-macos-arm64-1.zip" length="5714210" type="application/octet-stream" sparkle:edSignature="TWuqon4UyFICmoJC9kuRuFh0eacmgjYlOcEo/0PoB1jBh7kI8yMMeR+AwPBKQxtkVQgwB5qmWdwKjhwcO1h8BA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: o5Keg3fDWVUKryLUe7dNz0su5YTnP1WRR2XkUaiarMfytRGAvLD6YHLpuZfz4drOC96wk8+BXK4oACKAEHt9Dw==
+length: 1117
+-->
